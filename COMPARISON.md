@@ -35,12 +35,13 @@ This version:
 
 | | Official | This version |
 |---|---|---|
-| Right place first | 124 | 294 |
-| Right place lower in the list | 107 | 9 not first |
-| Right place not offered | 72 | |
+| Right place first | 124 | 298 |
+| Right place lower in the list | 107 | 0 |
+| Right place not offered | 72 | 5 |
 
 Of the 72 the official calculator does not offer, this version puts the right place first for 67.
-The other 5 were 4 places missing from GISCO (now covered, see below) and one bad reference point.
+The other 5: 4 places missing from GISCO (Noord, Willemstad, Mahina, Papara; added since, see below)
+and one bad reference point (Monthey).
 
 What the official calculator suggests first for some of them:
 
@@ -80,7 +81,7 @@ This version adds them from a built-in OpenStreetMap list (see README), merged w
 
 ## Not solved
 
-- Places not mapped as a settlement in OpenStreetMap either, e.g. Pos Chiquito (Aruba): use the map.
+- Places not mapped as a settlement in OpenStreetMap either, e.g. Pos Chiquito (Aruba): pick the nearest listed town.
 - Former names, e.g. Nur-Sultan (use Astana).
 
 Method: the official calculator was driven with the default map view; a place counts as found if the
