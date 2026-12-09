@@ -35,13 +35,9 @@ This version:
 
 | | Official | This version |
 |---|---|---|
-| Right place first | 124 | 298 |
+| Right place first | 124 | 303 |
 | Right place lower in the list | 107 | 0 |
-| Right place not offered | 72 | 5 |
-
-Of the 72 the official calculator does not offer, this version puts the right place first for 67.
-The other 5: 4 places missing from GISCO (Noord, Willemstad, Mahina, Papara; added since, see below)
-and one bad reference point (Monthey).
+| Right place not offered | 72 | 0 |
 
 What the official calculator suggests first for some of them:
 
@@ -84,5 +80,7 @@ This version adds them from a built-in OpenStreetMap list (see README), merged w
 - Places not mapped as a settlement in OpenStreetMap either, e.g. Pos Chiquito (Aruba): pick the nearest listed town.
 - Former names, e.g. Nur-Sultan (use Astana).
 
-Method: the official calculator was driven with the default map view; a place counts as found if the
-suggestion is in the right country and within 35 km of the reference point (GISCO data).
+Method: the official calculator was driven with the default map view; this version's search code was run
+in a browser on 2026-12-09 (current code). A place counts as found if the suggestion is in the right country
+and within 35 km of the reference point (GISCO data; 5 reference points that had been geocoded to a
+namesake elsewhere - Noord, Willemstad, Mahina, Papara, Monthey - were corrected by hand).
