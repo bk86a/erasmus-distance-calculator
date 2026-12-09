@@ -1,0 +1,267 @@
+// UI strings. EN is the source; other languages need review.
+var I18N = {
+  en: {
+    from: "Place of origin", to: "Place of destination",
+    country: "Country", selectCountry: "Select a country",
+    place: "City or town",
+    searching: "Searching…",
+    none: "No matching place found in this country. Check the spelling or try the name in the local language.",
+    error: "The place search is not available at the moment. Please try again later.",
+    distance: "Straight-line distance",
+    addr: "municipality centre",
+    nameNote: "About this name"
+  },
+  bg: {
+    from: "Място на тръгване", to: "Място на пристигане",
+    country: "Държава", selectCountry: "Изберете държава",
+    place: "Град",
+    searching: "Търсене…",
+    none: "Не е намерено съответстващо място в тази държава. Проверете изписването или опитайте с името на местния език.",
+    error: "Търсенето на места в момента не е достъпно. Моля, опитайте отново по-късно.",
+    distance: "Разстояние по права линия",
+    addr: "център на общината",
+    nameNote: "За това наименование"
+  },
+  cs: {
+    from: "Místo odjezdu", to: "Místo určení",
+    country: "Země", selectCountry: "Vyberte zemi",
+    place: "Město nebo obec",
+    searching: "Vyhledávání…",
+    none: "V této zemi nebylo nalezeno odpovídající místo. Zkontrolujte pravopis nebo zkuste název v místním jazyce.",
+    error: "Vyhledávání míst momentálně není k dispozici. Zkuste to prosím později.",
+    distance: "Vzdálenost vzdušnou čarou",
+    addr: "střed obce",
+    nameNote: "O tomto názvu"
+  },
+  da: {
+    from: "Afrejsested", to: "Bestemmelsessted",
+    country: "Land", selectCountry: "Vælg et land",
+    place: "By",
+    searching: "Søger…",
+    none: "Der blev ikke fundet et matchende sted i dette land. Kontrollér stavemåden, eller prøv navnet på det lokale sprog.",
+    error: "Stedsøgningen er ikke tilgængelig i øjeblikket. Prøv igen senere.",
+    distance: "Afstand i luftlinje",
+    addr: "kommunens centrum",
+    nameNote: "Om denne betegnelse"
+  },
+  de: {
+    from: "Herkunftsort", to: "Zielort",
+    country: "Land", selectCountry: "Land auswählen",
+    place: "Stadt oder Ort",
+    searching: "Suche läuft…",
+    none: "In diesem Land wurde kein passender Ort gefunden. Prüfen Sie die Schreibweise oder versuchen Sie den Namen in der Landessprache.",
+    error: "Die Ortssuche ist derzeit nicht verfügbar. Bitte versuchen Sie es später erneut.",
+    distance: "Entfernung in Luftlinie",
+    addr: "Gemeindezentrum",
+    nameNote: "Zu dieser Bezeichnung"
+  },
+  el: {
+    from: "Τόπος αναχώρησης", to: "Τόπος προορισμού",
+    country: "Χώρα", selectCountry: "Επιλέξτε χώρα",
+    place: "Πόλη ή κωμόπολη",
+    searching: "Αναζήτηση…",
+    none: "Δεν βρέθηκε αντίστοιχος τόπος σε αυτή τη χώρα. Ελέγξτε την ορθογραφία ή δοκιμάστε το όνομα στην τοπική γλώσσα.",
+    error: "Η αναζήτηση τόπων δεν είναι διαθέσιμη αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.",
+    distance: "Απόσταση σε ευθεία γραμμή",
+    addr: "κέντρο δήμου",
+    nameNote: "Σχετικά με την ονομασία"
+  },
+  es: {
+    from: "Lugar de origen", to: "Lugar de destino",
+    country: "País", selectCountry: "Seleccione un país",
+    place: "Ciudad o localidad",
+    searching: "Buscando…",
+    none: "No se ha encontrado ningún lugar coincidente en este país. Compruebe la ortografía o pruebe con el nombre en la lengua local.",
+    error: "La búsqueda de lugares no está disponible en este momento. Inténtelo de nuevo más tarde.",
+    distance: "Distancia en línea recta",
+    addr: "centro del municipio",
+    nameNote: "Sobre esta denominación"
+  },
+  et: {
+    from: "Lähtekoht", to: "Sihtkoht",
+    country: "Riik", selectCountry: "Valige riik",
+    place: "Linn või asula",
+    searching: "Otsimine…",
+    none: "Selles riigis ei leitud sobivat kohta. Kontrollige õigekirja või proovige nime kohalikus keeles.",
+    error: "Kohaotsing ei ole praegu saadaval. Palun proovige hiljem uuesti.",
+    distance: "Kaugus linnulennult",
+    addr: "omavalitsuse keskus",
+    nameNote: "Selle nimetuse kohta"
+  },
+  fi: {
+    from: "Lähtöpaikka", to: "Määränpää",
+    country: "Maa", selectCountry: "Valitse maa",
+    place: "Kaupunki tai taajama",
+    searching: "Haetaan…",
+    none: "Tästä maasta ei löytynyt vastaavaa paikkaa. Tarkista kirjoitusasu tai kokeile paikallista nimeä.",
+    error: "Paikkahaku ei ole tällä hetkellä käytettävissä. Yritä myöhemmin uudelleen.",
+    distance: "Etäisyys linnuntietä",
+    addr: "kunnan keskus",
+    nameNote: "Tästä nimityksestä"
+  },
+  fr: {
+    from: "Lieu de départ", to: "Lieu de destination",
+    country: "Pays", selectCountry: "Sélectionnez un pays",
+    place: "Ville ou localité",
+    searching: "Recherche…",
+    none: "Aucun lieu correspondant n’a été trouvé dans ce pays. Vérifiez l’orthographe ou essayez le nom dans la langue locale.",
+    error: "La recherche de lieux n’est pas disponible pour le moment. Veuillez réessayer plus tard.",
+    distance: "Distance à vol d’oiseau",
+    addr: "centre de la commune",
+    nameNote: "À propos de cette dénomination"
+  },
+  ga: {
+    from: "Áit tionscnaimh", to: "Ceann scríbe",
+    country: "Tír", selectCountry: "Roghnaigh tír",
+    place: "Cathair nó baile",
+    searching: "Á chuardach…",
+    none: "Níor aimsíodh áit chomhoiriúnach sa tír seo. Seiceáil an litriú nó bain triail as an ainm sa teanga áitiúil.",
+    error: "Níl an cuardach áiteanna ar fáil faoi láthair. Bain triail eile as ar ball.",
+    distance: "Achar díreach",
+    addr: "lár an bhardais",
+    nameNote: "Faoin ainm seo"
+  },
+  hr: {
+    from: "Mjesto polaska", to: "Odredište",
+    country: "Država", selectCountry: "Odaberite državu",
+    place: "Grad ili mjesto",
+    searching: "Pretraživanje…",
+    none: "U ovoj državi nije pronađeno odgovarajuće mjesto. Provjerite pravopis ili pokušajte s nazivom na lokalnom jeziku.",
+    error: "Pretraživanje mjesta trenutačno nije dostupno. Pokušajte ponovno kasnije.",
+    distance: "Zračna udaljenost",
+    addr: "središte općine",
+    nameNote: "O ovom nazivu"
+  },
+  hu: {
+    from: "Kiindulási hely", to: "Célállomás",
+    country: "Ország", selectCountry: "Válasszon országot",
+    place: "Város vagy település",
+    searching: "Keresés…",
+    none: "Ebben az országban nem található megfelelő hely. Ellenőrizze a helyesírást, vagy próbálja a helyi nyelvű nevet.",
+    error: "A helykeresés jelenleg nem érhető el. Kérjük, próbálja újra később.",
+    distance: "Légvonalbeli távolság",
+    addr: "településközpont",
+    nameNote: "Az elnevezésről"
+  },
+  it: {
+    from: "Luogo di partenza", to: "Luogo di destinazione",
+    country: "Paese", selectCountry: "Selezionare un paese",
+    place: "Città o località",
+    searching: "Ricerca in corso…",
+    none: "Nessun luogo corrispondente trovato in questo paese. Controllare l’ortografia o provare con il nome nella lingua locale.",
+    error: "La ricerca dei luoghi non è al momento disponibile. Riprovare più tardi.",
+    distance: "Distanza in linea retta",
+    addr: "centro del comune",
+    nameNote: "Su questa denominazione"
+  },
+  lt: {
+    from: "Išvykimo vieta", to: "Paskirties vieta",
+    country: "Šalis", selectCountry: "Pasirinkite šalį",
+    place: "Miestas ar gyvenvietė",
+    searching: "Ieškoma…",
+    none: "Šioje šalyje atitinkančios vietos nerasta. Patikrinkite rašybą arba pabandykite pavadinimą vietos kalba.",
+    error: "Vietų paieška šiuo metu neveikia. Bandykite vėliau.",
+    distance: "Atstumas tiesia linija",
+    addr: "savivaldybės centras",
+    nameNote: "Apie šį pavadinimą"
+  },
+  lv: {
+    from: "Izbraukšanas vieta", to: "Galamērķis",
+    country: "Valsts", selectCountry: "Izvēlieties valsti",
+    place: "Pilsēta vai apdzīvota vieta",
+    searching: "Meklē…",
+    none: "Šajā valstī netika atrasta atbilstoša vieta. Pārbaudiet pareizrakstību vai mēģiniet nosaukumu vietējā valodā.",
+    error: "Vietu meklēšana pašlaik nav pieejama. Lūdzu, mēģiniet vēlreiz vēlāk.",
+    distance: "Attālums taisnā līnijā",
+    addr: "pašvaldības centrs",
+    nameNote: "Par šo nosaukumu"
+  },
+  mt: {
+    from: "Post tat-tluq", to: "Destinazzjoni",
+    country: "Pajjiż", selectCountry: "Agħżel pajjiż",
+    place: "Belt jew raħal",
+    searching: "Qed infittxu…",
+    none: "Ma nstab l-ebda post li jaqbel f’dan il-pajjiż. Iċċekkja l-ortografija jew ipprova l-isem bil-lingwa lokali.",
+    error: "It-tfittxija tal-postijiet mhijiex disponibbli bħalissa. Erġa’ pprova aktar tard.",
+    distance: "Distanza f’linja dritta",
+    addr: "ċentru tal-lokalità",
+    nameNote: "Dwar din id-denominazzjoni"
+  },
+  nl: {
+    from: "Plaats van vertrek", to: "Plaats van bestemming",
+    country: "Land", selectCountry: "Selecteer een land",
+    place: "Stad of plaats",
+    searching: "Zoeken…",
+    none: "Er is geen overeenkomende plaats in dit land gevonden. Controleer de spelling of probeer de naam in de lokale taal.",
+    error: "Het zoeken naar plaatsen is momenteel niet beschikbaar. Probeer het later opnieuw.",
+    distance: "Afstand in vogelvlucht",
+    addr: "centrum van de gemeente",
+    nameNote: "Over deze benaming"
+  },
+  pl: {
+    from: "Miejsce wyjazdu", to: "Miejsce docelowe",
+    country: "Kraj", selectCountry: "Wybierz kraj",
+    place: "Miasto lub miejscowość",
+    searching: "Wyszukiwanie…",
+    none: "W tym kraju nie znaleziono pasującego miejsca. Sprawdź pisownię lub spróbuj nazwy w języku lokalnym.",
+    error: "Wyszukiwanie miejsc jest obecnie niedostępne. Spróbuj ponownie później.",
+    distance: "Odległość w linii prostej",
+    addr: "centrum gminy",
+    nameNote: "O tej nazwie"
+  },
+  pt: {
+    from: "Local de partida", to: "Local de destino",
+    country: "País", selectCountry: "Selecione um país",
+    place: "Cidade ou localidade",
+    searching: "A pesquisar…",
+    none: "Não foi encontrado nenhum local correspondente neste país. Verifique a ortografia ou experimente o nome na língua local.",
+    error: "A pesquisa de locais não está disponível de momento. Tente novamente mais tarde.",
+    distance: "Distância em linha reta",
+    addr: "centro do município",
+    nameNote: "Sobre esta designação"
+  },
+  ro: {
+    from: "Locul de plecare", to: "Locul de destinație",
+    country: "Țara", selectCountry: "Selectați o țară",
+    place: "Oraș sau localitate",
+    searching: "Căutare…",
+    none: "Nu a fost găsit niciun loc corespunzător în această țară. Verificați ortografia sau încercați numele în limba locală.",
+    error: "Căutarea locurilor nu este disponibilă momentan. Vă rugăm să încercați din nou mai târziu.",
+    distance: "Distanța în linie dreaptă",
+    addr: "centrul localității",
+    nameNote: "Despre această denumire"
+  },
+  sk: {
+    from: "Miesto odchodu", to: "Miesto určenia",
+    country: "Krajina", selectCountry: "Vyberte krajinu",
+    place: "Mesto alebo obec",
+    searching: "Vyhľadáva sa…",
+    none: "V tejto krajine sa nenašlo zodpovedajúce miesto. Skontrolujte pravopis alebo skúste názov v miestnom jazyku.",
+    error: "Vyhľadávanie miest momentálne nie je k dispozícii. Skúste to neskôr.",
+    distance: "Vzdušná vzdialenosť",
+    addr: "stred obce",
+    nameNote: "O tomto názve"
+  },
+  sl: {
+    from: "Kraj odhoda", to: "Kraj prihoda",
+    country: "Država", selectCountry: "Izberite državo",
+    place: "Mesto ali kraj",
+    searching: "Iskanje…",
+    none: "V tej državi ni bilo najdenega ustreznega kraja. Preverite črkovanje ali poskusite z imenom v lokalnem jeziku.",
+    error: "Iskanje krajev trenutno ni na voljo. Poskusite znova pozneje.",
+    distance: "Zračna razdalja",
+    addr: "središče občine",
+    nameNote: "O tem imenu"
+  },
+  sv: {
+    from: "Avreseort", to: "Destination",
+    country: "Land", selectCountry: "Välj ett land",
+    place: "Stad eller ort",
+    searching: "Söker…",
+    none: "Ingen matchande plats hittades i detta land. Kontrollera stavningen eller försök med namnet på det lokala språket.",
+    error: "Platssökningen är inte tillgänglig just nu. Försök igen senare.",
+    distance: "Avstånd fågelvägen",
+    addr: "kommunens centrum",
+    nameNote: "Om denna benämning"
+  }
+};

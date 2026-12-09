@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Erasmus+ distance calculator - local</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  html, body { margin: 0; height: 100%; font: 14px/1.4 Arial, sans-serif; }
+  .bar { display: flex; justify-content: space-between; align-items: center; padding: 6px 12px; background: #f3f6fa; border-bottom: 1px solid #cfcfcf; font-size: 12px; color: #515560; }
+</style>
+<script>
+  // Must be served over http://localhost (Webtools refuses other hosts and file://).
+  var L = (new URLSearchParams(location.search).get('lang') || 'en').slice(0, 2).toLowerCase();
+  document.documentElement.lang = L;
+</script>
+<script defer src="https://webtools.europa.eu/load.js"></script>
+</head>
+<body>
+<div class="bar">
+  <span>Prototype - not an official European Commission tool.</span>
+  <label>Language <select id="lang" onchange="location.search='?lang='+this.value"></select></label>
+</div>
+<script>
+  var s = document.getElementById('lang');
+  'bg cs da de el en es et fi fr ga hr hu it lt lv mt nl pl pt ro sk sl sv'.split(' ').forEach(function (c) { s.add(new Option(c, c, false, c === L)); });
+  var base = location.origin + location.pathname.replace(/[^\/]*$/, '');
+  var cfg = document.createElement('script');
+  cfg.type = 'application/json';
+  cfg.textContent = JSON.stringify({ service: 'map', version: '3.0', height: 'calc(100vh - 40px)', custom: [base + 'dist/custom.js', base + 'dist/calc.css'] });
+  document.body.appendChild(cfg);
+</script>
+</body>
+</html>

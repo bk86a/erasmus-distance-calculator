@@ -1,0 +1,6 @@
+{
+  "service": "map",
+  "version": "3.0",
+  "path": "{widget_path}",
+  "custom": ["{widget_path}/custom.js", "{widget_path}/calc.css"]
+}
